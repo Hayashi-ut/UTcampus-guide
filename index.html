@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UTokyo Law & Politics – Campus Guide</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&family=Inter:wght@400;500;600&display=swap');
+
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f6f2;
+            color: #1a1a1a;
+            min-height: 100vh;
+            padding: 32px 16px 64px;
+        }
+
+        .page-wrapper {
+            max-width: 680px;
+            margin: 0 auto;
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            margin-bottom: 48px;
+            padding-bottom: 32px;
+            border-bottom: 1px solid #d8d4c8;
+        }
+
+        .school-label {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #7c6f5a;
+            margin-bottom: 12px;
+        }
+
+        h1 {
+            font-family: 'EB Garamond', serif;
+            font-size: 2.2rem;
+            font-weight: 400;
+            line-height: 1.2;
+            color: #1a1a1a;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            font-size: 0.9rem;
+            color: #7c6f5a;
+            letter-spacing: 0.04em;
+        }
+
+        /* Stop button */
+        .stop-bar {
+            display: flex;
+            justify-content: flex-end;
+            margin-bottom: 24px;
+        }
+
+        .btn-stop {
+            background: none;
+            border: 1px solid #c5bfb0;
+            color: #7c6f5a;
+            padding: 7px 16px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-family: 'Inter', sans-serif;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .btn-stop:hover {
+            border-color: #8b3a2a;
+            color: #8b3a2a;
+        }
+
+        /* Section cards */
+        .section-card {
+            background: white;
+            border: 1px solid #e2ddd4;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            overflow: hidden;
+            transition: box-shadow 0.2s;
+        }
+
+        .section-card:hover {
+            box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 18px 20px;
+            border-bottom: 1px solid #f0ece4;
+        }
+
+        .section-number {
+            font-family: 'EB Garamond', serif;
+            font-size: 1.5rem;
+            color: #c5bfb0;
+            line-height: 1;
+            min-width: 28px;
+        }
+
+        .section-title {
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: #3d3628;
+            line-height: 1.4;
+        }
+
+        .card-body {
+            padding: 20px;
+        }
+
+        .text-box {
+            font-size: 0.93rem;
+            line-height: 1.75;
+            color: #3d3628;
+            margin-bottom: 16px;
+        }
+
+        /* Play button */
+        .btn-play {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: #2c2416;
+            color: #f7f3ea;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 3px;
+            font-size: 0.82rem;
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            letter-spacing: 0.03em;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .btn-play:hover {
+            background: #4a3f2e;
+        }
+
+        .btn-play.playing {
+            background: #8b3a2a;
+        }
+
+        .btn-play svg {
+            width: 14px;
+            height: 14px;
+            fill: currentColor;
+            flex-shrink: 0;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 48px;
+            font-size: 0.75rem;
+            color: #b0a898;
+            letter-spacing: 0.04em;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            * { transition: none !important; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="page-wrapper">
+
+    <header>
+        <div class="school-label">University of Tokyo</div>
+        <h1>Law &amp; Politics<br>Campus Guide</h1>
+        <p class="subtitle">Audio Tour &nbsp;·&nbsp; English</p>
+    </header>
+
+    <div class="stop-bar">
+        <button class="btn-stop" onclick="stopAll()">■ Stop Audio</button>
+    </div>
+
+    <!-- Section 1 -->
+    <div class="section-card">
+        <div class="card-header">
+            <span class="section-number">1</span>
+            <span class="section-title">The History of Yasuda Auditorium and the Hub of Law and Politics</span>
+        </div>
+        <div class="card-body">
+            <p class="text-box">Hello and welcome to the Graduate Schools for Law and Politics at the University of Tokyo. Standing proudly at the center of the Hongo Campus, Yasuda Auditorium is globally recognized as the symbol of the university. Built from the late Taisho to the early Showa era, this historic hall survived the Great Kanto Earthquake and witnessed pivotal moments in postwar student movements, standing as a monument to Japan's turbulent history. Interestingly, the area surrounding this auditorium forms the very heart of legal and political studies in Japan. Since its establishment in the Meiji era, this campus has laid the foundation for Japan's modern legal and political systems, and it continues to cultivate leaders who excel in the legal world, government, and academia globally.</p>
+            <button class="btn-play" onclick="speak(this)">
+                <svg viewBox="0 0 16 16"><path d="M3 2.5l10 5.5-10 5.5V2.5z"/></svg>
+                Play Audio
+            </button>
+        </div>
+    </div>
+
+    <!-- Section 2 -->
+    <div class="section-card">
+        <div class="card-header">
+            <span class="section-number">2</span>
+            <span class="section-title">Masterpieces of Uchida Gothic: Faculty of Law &amp; Letters Buildings No. 1 to No. 4</span>
+        </div>
+        <div class="card-body">
+            <p class="text-box">Standing before Yasuda Auditorium, you will see majestic, brown-brick buildings on both sides. These are Faculty of Law and Letters Buildings No. 1 and No. 2, with Buildings No. 3 and No. 4 situated just behind them. Designed by Professor Yoshikazu Uchida, a renowned architect who also served as the university's president, this architectural style is affectionately called Uchida Gothic and is designated as a Registered Cultural Property of Japan. Key features include the pointed gothic arches at the entrances and the beautiful, continuous lines of the windows. Inside these walls lie the traditional seminar rooms and lecture halls of our graduate school. Here, students in the General Legal Studies track and the Legal Professional Training track engage in high-level debates, shaping their legal minds within these historic halls.</p>
+            <button class="btn-play" onclick="speak(this)">
+                <svg viewBox="0 0 16 16"><path d="M3 2.5l10 5.5-10 5.5V2.5z"/></svg>
+                Play Audio
+            </button>
+        </div>
+    </div>
+
+    <!-- Section 3 -->
+    <div class="section-card">
+        <div class="card-header">
+            <span class="section-number">3</span>
+            <span class="section-title">From Tradition to the Future: The Glass Building</span>
+        </div>
+        <div class="card-body">
+            <p class="text-box">As you walk past the classic Law and Letters buildings, a striking, modern structure made entirely of glass will appear before you. Completed in 2017, this is the General Education Building for Law and Politics, commonly known as the Glass Building. It stands as a perfect symbol of the fusion of tradition and innovation. Beyond its stunning exterior, the inside features state-of-the-art learning facilities tailored for the Law School. This includes a spacious student lounge filled with natural light, a high-tech Moot Court that replicates a real courtroom, and dedicated seminar rooms designed for intensive, small-group discussions. It is a cutting-edge hub where students learn from the wisdom of the past while honing practical skills to shape the future of justice.</p>
+            <button class="btn-play" onclick="speak(this)">
+                <svg viewBox="0 0 16 16"><path d="M3 2.5l10 5.5-10 5.5V2.5z"/></svg>
+                Play Audio
+            </button>
+        </div>
+    </div>
+
+    <!-- Section 4 -->
+    <div class="section-card">
+        <div class="card-header">
+            <span class="section-number">4</span>
+            <span class="section-title">An Oasis of History and Nature: Sanshiro Pond</span>
+        </div>
+        <div class="card-body">
+            <p class="text-box">Just a short walk from the cutting-edge facilities, you will find a quiet pond surrounded by dense, lush greenery. This is Sanshiro Pond. Formally named Ikutokuen Shinji-ike, it was originally part of the magnificent landscape gardens of the Maeda Clan's Edo residence during the samurai era. It captured the public's imagination as the setting for Soseki Natsume's famous novel Sanshiro, which is how it got its current nickname. Strolling around the pond, the deep silence and rich nature make you completely forget that you are in the heart of Tokyo and inside a university campus. Students and professors from our graduate school often walk along these shores, stepping away from complex legal codes and political debates to refresh their minds.</p>
+            <button class="btn-play" onclick="speak(this)">
+                <svg viewBox="0 0 16 16"><path d="M3 2.5l10 5.5-10 5.5V2.5z"/></svg>
+                Play Audio
+            </button>
+        </div>
+    </div>
+
+    <!-- Section 5 -->
+    <div class="section-card">
+        <div class="card-header">
+            <span class="section-number">5</span>
+            <span class="section-title">Conclusion</span>
+        </div>
+        <div class="card-body">
+            <p class="text-box">From the historic Uchida Gothic halls and the forward-looking Glass Building to the tranquil Sanshiro Pond — the Graduate Schools for Law and Politics at the University of Tokyo is a place where tradition, innovation, and nature coexist in perfect harmony. We invite you to take your next step here, on this very campus, to help design the rules and frameworks of the future. Thank you very much for visiting us today. Please enjoy the rest of your time exploring our beautiful campus!</p>
+            <button class="btn-play" onclick="speak(this)">
+                <svg viewBox="0 0 16 16"><path d="M3 2.5l10 5.5-10 5.5V2.5z"/></svg>
+                Play Audio
+            </button>
+        </div>
+    </div>
+
+    <footer>
+        Graduate Schools for Law and Politics &nbsp;·&nbsp; The University of Tokyo
+    </footer>
+
+</div>
+
+<script>
+    let currentButton = null;
+
+    function getFemalevoice() {
+        const voices = window.speechSynthesis.getVoices();
+        // Prefer high-quality English female voices
+        const preferred = [
+            'Samantha', 'Karen', 'Moira', 'Tessa',  // macOS/iOS
+            'Microsoft Zira', 'Microsoft Eva',         // Windows
+            'Google US English',                       // Chrome
+        ];
+        for (const name of preferred) {
+            const v = voices.find(v => v.name.includes(name));
+            if (v) return v;
+        }
+        // Fallback: any English female voice
+        return voices.find(v => /en/i.test(v.lang) && /female/i.test(v.name))
+            || voices.find(v => /en-US/i.test(v.lang))
+            || null;
+    }
+
+    function speak(button) {
+        stopAll();
+
+        const textBox = button.closest('.card-body').querySelector('.text-box');
+        const utterance = new SpeechSynthesisUtterance(textBox.innerText);
+        utterance.lang = 'en-US';
+        utterance.rate = 1.0;
+        utterance.pitch = 1.05;
+
+        // Wait for voices to load if needed
+        const trySpeak = () => {
+            const voice = getFemalevoice();
+            if (voice) utterance.voice = voice;
+            window.speechSynthesis.speak(utterance);
+        };
+
+        if (window.speechSynthesis.getVoices().length === 0) {
+            window.speechSynthesis.onvoiceschanged = trySpeak;
+        } else {
+            trySpeak();
+        }
+
+        currentButton = button;
+        button.classList.add('playing');
+        button.innerHTML = `<svg viewBox="0 0 16 16" style="width:14px;height:14px;fill:currentColor;flex-shrink:0"><rect x="3" y="2" width="4" height="12"/><rect x="9" y="2" width="4" height="12"/></svg> Playing…`;
+
+        utterance.onend = () => resetButton(button);
+        utterance.onerror = () => resetButton(button);
+    }
+
+    function stopAll() {
+        window.speechSynthesis.cancel();
+        if (currentButton) resetButton(currentButton);
+    }
+
+    function resetButton(button) {
+        button.classList.remove('playing');
+        button.innerHTML = `<svg viewBox="0 0 16 16" style="width:14px;height:14px;fill:currentColor;flex-shrink:0"><path d="M3 2.5l10 5.5-10 5.5V2.5z"/></svg> Play Audio`;
+        currentButton = null;
+    }
+</script>
+</body>
+</html>
